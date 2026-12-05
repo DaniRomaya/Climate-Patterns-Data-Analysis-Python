@@ -1,4 +1,3 @@
-%%writefile app.py
 # Streamlit app for the saved TMAX and TMIN linear regression models.
 # app.py runs as an independent program, so it imports its own libraries.
 
