@@ -147,10 +147,6 @@ Your actual folder and notebook names may differ.
 
 Potential improvements for this project include:
 
-- Comparing temperature trends across all five Michigan weather stations.
-- Investigating whether minimum temperatures are increasing faster than maximum temperatures.
-- Exploring polynomial regression to identify nonlinear temperature patterns.
-- Testing models using separate training and testing periods.
 - Expanding the dataset to include more historical years for a better understanding of long-term temperature changes.
 
 ## Data Source
