@@ -1,0 +1,11 @@
+{
+    "model_type": "LinearRegression",
+    "input": "calendar year (e.g., 2025), not centered",
+    "output": "annual average temperature in \u00b0C",
+    "training_years": [
+        2006,
+        2025
+    ],
+    "TMAX_trend_per_decade": 0.5767547636125288,
+    "TMIN_trend_per_decade": 0.5286552615246578
+}
