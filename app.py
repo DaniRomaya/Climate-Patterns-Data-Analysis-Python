@@ -27,11 +27,10 @@ def load_models():
 
 try:
     max_model, min_model, info = load_models()
-except FileNotFoundError:
-    st.error(
-        "Model files missing. Place tmax_linear_model.joblib, "
-        "tmin_linear_model.joblib, and model_info.json in the same folder as app.py."
-    )
+except FileNotFoundError as e:
+    st.error(f"Missing file: {e}")
+    st.write("Looking in:", str(MODEL_DIR))
+    st.write("Files found there:", sorted(p.name for p in MODEL_DIR.iterdir()))
     st.stop()
 
 train_start, train_end = info["training_years"]
